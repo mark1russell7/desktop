@@ -225,8 +225,8 @@ importers:
   packages/desktop:
     dependencies:
       '@mark1russell7/files':
-        specifier: ^0.0.7
-        version: 0.0.7
+        specifier: ^0.0.8
+        version: 0.0.8
     devDependencies:
       '@mark1russell7/cue':
         specifier: ^2.0.0
@@ -530,6 +530,10 @@ packages:
 
   '@mark1russell7/files@0.0.7':
     resolution: {integrity: sha512-Fa848T4nRyQClxX1eAH9rpnJFdxQ2apKsty1wUIg/OYHVIDR2Yw845upYSrafMQbN2DVMS3EFDCTj7C5Ebj2pQ==}
+    engines: {node: '>=22'}
+
+  '@mark1russell7/files@0.0.8':
+    resolution: {integrity: sha512-buuW544CdVJxxWQUb3fsTC7SxgbxGR9z8yw+KofMWm8x8Rms4bT003bOpk95Ue8wzGvzQfp9vDhuJ/cbzzfaBw==}
     engines: {node: '>=22'}
 
   '@mark1russell7/rigor-generators@0.2.8':
@@ -1886,6 +1890,8 @@ snapshots:
   '@mark1russell7/cue@2.1.4': {}
 
   '@mark1russell7/files@0.0.7': {}
+
+  '@mark1russell7/files@0.0.8': {}
 
   '@mark1russell7/rigor-generators@0.2.8': {}
 
