@@ -1,5 +1,11 @@
 # Changelog of @mark1russell7/desktop
 
+## 0.1.8
+
+### Patch Changes
+
+- 195956f: The release train: the ranges of @mark1russell7/files change to a version outside the old range.
+
 ## 0.1.7
 
 The release train changes the range of `@mark1russell7/files` to a version outside the old range. The public types do not name @mark1russell7/files.
