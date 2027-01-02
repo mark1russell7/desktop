@@ -1,5 +1,11 @@
 # Changelog of @mark1russell7/desktop
 
+## 0.1.20
+
+### Patch Changes
+
+- 2901f6a: The release train: the ranges of @mark1russell7/files change to a version outside the old range.
+
 ## 0.1.19
 
 ### Patch Changes
